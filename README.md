@@ -1,5 +1,4 @@
-# Hi, I'm Vanshika Agrawal 👋
-
+<h1 align="center">Hi, I'm Vanshika Agrawal 👋</h1>
 <p align="center">
   <img src="https://media.giphy.com/media/LC9iArEoJuayRH8Pkt/giphy.gif" width="350" alt="Spider-Verse animation"/>
 </p>
