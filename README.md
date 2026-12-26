@@ -3,7 +3,9 @@
   <img src="https://media.giphy.com/media/LC9iArEoJuayRH8Pkt/giphy.gif" width="350" alt="Spider-Verse animation"/>
 </p>
 
-### Python Developer | Data Science | Backend Development
+<p align="center">
+  <strong>Python Developer · Data Science · Backend Development</strong>
+</p>
 
 Computer Science graduate specializing in Data Science, with an
 interest in building backend APIs, analyzing data and deploying
