@@ -14,7 +14,8 @@ applications on AWS.
 Based in Indore, India · Open to remote opportunities
 
 [LinkedIn](https://www.linkedin.com/in/vanshika-agrawal-46469b261) ·
-[Email](mailto:vanshikaagrawal2903@gmail.com)
+[Email](mailto:vanshikaagrawal2903@gmail.com) ·
+[Resume](https://drive.google.com/file/d/1NYoiBnG4KQiMYHhwq7Dyz8aOtw2mbtYR/view)
 
 ---
 
